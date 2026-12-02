@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-02T12:38:04+00:00",
+ "generatedAt": "2026-12-02T13:14:07+00:00",
  "source": "Yahoo Finance via yfinance (kan være forsinket)",
  "quotes": {
   "OSEBX.OL": {
-   "last": 2131.45,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 2131.1499,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 2106.6599,
-   "changePct": 1.18,
+   "changePct": 1.16,
    "intraday": true,
    "dailyCloses": [
     {
@@ -39,15 +39,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 2131.45
+     "close": 2131.1499
     }
    ]
   },
   "OBX.OL": {
-   "last": 2046.72,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 2046.53,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 2018.9,
-   "changePct": 1.38,
+   "changePct": 1.37,
    "intraday": true,
    "dailyCloses": [
     {
@@ -80,15 +80,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 2046.72
+     "close": 2046.53
     }
    ]
   },
   "EQNR.OL": {
-   "last": 401.1,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 400.9,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 396.9,
-   "changePct": 1.06,
+   "changePct": 1.01,
    "intraday": true,
    "dailyCloses": [
     {
@@ -121,15 +121,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 401.1
+     "close": 400.9
     }
    ]
   },
   "DNB.OL": {
-   "last": 328.1,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 327.6,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 327.6,
-   "changePct": 0.15,
+   "changePct": 0.0,
    "intraday": true,
    "dailyCloses": [
     {
@@ -162,15 +162,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 328.1
+     "close": 327.6
     }
    ]
   },
   "MOWI.OL": {
-   "last": 228.8,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 229.0,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 223.8,
-   "changePct": 2.23,
+   "changePct": 2.32,
    "intraday": true,
    "dailyCloses": [
     {
@@ -208,10 +208,10 @@
    ]
   },
   "TEL.OL": {
-   "last": 134.1,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 134.3,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 132.1,
-   "changePct": 1.51,
+   "changePct": 1.67,
    "intraday": true,
    "dailyCloses": [
     {
@@ -244,15 +244,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 134.1
+     "close": 134.3
     }
    ]
   },
   "YAR.OL": {
-   "last": 399.4,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 398.8,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 379.4,
-   "changePct": 5.27,
+   "changePct": 5.11,
    "intraday": true,
    "dailyCloses": [
     {
@@ -285,15 +285,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 399.4
+     "close": 398.8
     }
    ]
   },
   "NHY.OL": {
-   "last": 68.42,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 68.44,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 66.98,
-   "changePct": 2.15,
+   "changePct": 2.18,
    "intraday": true,
    "dailyCloses": [
     {
@@ -326,15 +326,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 68.42
+     "close": 68.44
     }
    ]
   },
   "ORK.OL": {
-   "last": 108.5,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 108.6,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 105.0,
-   "changePct": 3.33,
+   "changePct": 3.43,
    "intraday": true,
    "dailyCloses": [
     {
@@ -367,15 +367,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 108.5
+     "close": 108.6
     }
    ]
   },
   "SALM.OL": {
-   "last": 579.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 581.5,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 562.0,
-   "changePct": 3.02,
+   "changePct": 3.47,
    "intraday": true,
    "dailyCloses": [
     {
@@ -408,15 +408,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 579.0
+     "close": 581.5
     }
    ]
   },
   "AKRBP.OL": {
-   "last": 324.8,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 325.1,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 320.0,
-   "changePct": 1.5,
+   "changePct": 1.59,
    "intraday": true,
    "dailyCloses": [
     {
@@ -449,15 +449,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 324.8
+     "close": 325.1
     }
    ]
   },
   "KOG.OL": {
-   "last": 375.4,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 375.8,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 366.6,
-   "changePct": 2.4,
+   "changePct": 2.51,
    "intraday": true,
    "dailyCloses": [
     {
@@ -490,15 +490,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 375.4
+     "close": 375.8
     }
    ]
   },
   "GJF.OL": {
-   "last": 285.8,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 286.4,
+   "asOf": "2026-12-02T13:50:00+01:00",
    "prevClose": 286.2,
-   "changePct": -0.14,
+   "changePct": 0.07,
    "intraday": true,
    "dailyCloses": [
     {
@@ -531,13 +531,13 @@
     },
     {
      "date": "2026-12-02",
-     "close": 285.8
+     "close": 286.4
     }
    ]
   },
   "STB.OL": {
    "last": 204.6,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 202.6,
    "changePct": 0.99,
    "intraday": true,
@@ -577,10 +577,10 @@
    ]
   },
   "SUBC.OL": {
-   "last": 379.6,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 377.8,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 378.0,
-   "changePct": 0.42,
+   "changePct": -0.05,
    "intraday": true,
    "dailyCloses": [
     {
@@ -613,15 +613,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 379.6
+     "close": 377.8
     }
    ]
   },
   "FRO.OL": {
-   "last": 481.8,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 480.1,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 487.1,
-   "changePct": -1.09,
+   "changePct": -1.44,
    "intraday": true,
    "dailyCloses": [
     {
@@ -654,15 +654,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 481.8
+     "close": 480.1
     }
    ]
   },
   "AKER.OL": {
-   "last": 1080.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 1084.0,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 1074.0,
-   "changePct": 0.56,
+   "changePct": 0.93,
    "intraday": true,
    "dailyCloses": [
     {
@@ -695,15 +695,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 1080.0
+     "close": 1084.0
     }
    ]
   },
   "BAKKA.OL": {
-   "last": 417.4,
-   "asOf": "2026-12-02T13:15:00+01:00",
+   "last": 417.8,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 411.8,
-   "changePct": 1.36,
+   "changePct": 1.46,
    "intraday": true,
    "dailyCloses": [
     {
@@ -736,15 +736,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 417.4
+     "close": 417.8
     }
    ]
   },
   "LSG.OL": {
-   "last": 44.28,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 44.4,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 43.32,
-   "changePct": 2.22,
+   "changePct": 2.49,
    "intraday": true,
    "dailyCloses": [
     {
@@ -777,15 +777,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 44.28
+     "close": 44.4
     }
    ]
   },
   "TGS.OL": {
-   "last": 138.7,
-   "asOf": "2026-12-02T13:10:00+01:00",
+   "last": 138.6,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 137.6,
-   "changePct": 0.8,
+   "changePct": 0.73,
    "intraday": true,
    "dailyCloses": [
     {
@@ -818,15 +818,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 138.7
+     "close": 138.6
     }
    ]
   },
   "VAR.OL": {
-   "last": 45.46,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 45.49,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 44.89,
-   "changePct": 1.27,
+   "changePct": 1.34,
    "intraday": true,
    "dailyCloses": [
     {
@@ -859,15 +859,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 45.46
+     "close": 45.49
     }
    ]
   },
   "NOD.OL": {
-   "last": 174.8,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 174.5,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 175.0,
-   "changePct": -0.11,
+   "changePct": -0.29,
    "intraday": true,
    "dailyCloses": [
     {
@@ -900,15 +900,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 174.8
+     "close": 174.5
     }
    ]
   },
   "NEL.OL": {
-   "last": 1.85,
-   "asOf": "2026-12-02T13:15:00+01:00",
+   "last": 1.846,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 1.752,
-   "changePct": 5.59,
+   "changePct": 5.37,
    "intraday": true,
    "dailyCloses": [
     {
@@ -941,15 +941,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 1.85
+     "close": 1.846
     }
    ]
   },
   "HEX.OL": {
-   "last": 11.56,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 11.62,
+   "asOf": "2026-12-02T13:45:00+01:00",
    "prevClose": 11.44,
-   "changePct": 1.05,
+   "changePct": 1.57,
    "intraday": true,
    "dailyCloses": [
     {
@@ -982,15 +982,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 11.56
+     "close": 11.62
     }
    ]
   },
   "TOM.OL": {
-   "last": 82.3,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 82.0,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 82.35,
-   "changePct": -0.06,
+   "changePct": -0.43,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1023,15 +1023,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 82.3
+     "close": 82.0
     }
    ]
   },
   "ELK.OL": {
-   "last": 33.76,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 33.58,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 32.76,
-   "changePct": 3.05,
+   "changePct": 2.5,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1064,15 +1064,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 33.76
+     "close": 33.58
     }
    ]
   },
   "ENTRA.OL": {
-   "last": 103.8,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 104.6,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 103.2,
-   "changePct": 0.58,
+   "changePct": 1.36,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1105,15 +1105,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 103.8
+     "close": 104.6
     }
    ]
   },
   "AUSS.OL": {
-   "last": 89.1,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 89.4,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 87.5,
-   "changePct": 1.83,
+   "changePct": 2.17,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1146,13 +1146,13 @@
     },
     {
      "date": "2026-12-02",
-     "close": 89.1
+     "close": 89.4
     }
    ]
   },
   "VEI.OL": {
    "last": 238.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "asOf": "2026-12-02T13:50:00+01:00",
    "prevClose": 235.0,
    "changePct": 1.28,
    "intraday": true,
@@ -1192,10 +1192,10 @@
    ]
   },
   "EPR.OL": {
-   "last": 84.4,
-   "asOf": "2026-12-02T13:05:00+01:00",
+   "last": 84.5,
+   "asOf": "2026-12-02T13:45:00+01:00",
    "prevClose": 83.7,
-   "changePct": 0.84,
+   "changePct": 0.96,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1228,15 +1228,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 84.4
+     "close": 84.5
     }
    ]
   },
   "KID.OL": {
-   "last": 153.4,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 153.2,
+   "asOf": "2026-12-02T13:50:00+01:00",
    "prevClose": 150.8,
-   "changePct": 1.72,
+   "changePct": 1.59,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1269,15 +1269,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 153.4
+     "close": 153.2
     }
    ]
   },
   "PROT.OL": {
-   "last": 497.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 498.0,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 498.6,
-   "changePct": -0.32,
+   "changePct": -0.12,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1310,15 +1310,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 497.0
+     "close": 498.0
     }
    ]
   },
   "MING.OL": {
-   "last": 219.7,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 219.45,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 218.25,
-   "changePct": 0.66,
+   "changePct": 0.55,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1351,15 +1351,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 219.7
+     "close": 219.45
     }
    ]
   },
   "BWLPG.OL": {
-   "last": 229.4,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 229.0,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 234.4,
-   "changePct": -2.13,
+   "changePct": -2.3,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1392,15 +1392,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 229.4
+     "close": 229.0
     }
    ]
   },
   "HAFNI.OL": {
-   "last": 88.7,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 88.55,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 90.2,
-   "changePct": -1.66,
+   "changePct": -1.83,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1433,15 +1433,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 88.7
+     "close": 88.55
     }
    ]
   },
   "WAWI.OL": {
-   "last": 164.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 163.9,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 163.6,
-   "changePct": 0.24,
+   "changePct": 0.18,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1474,15 +1474,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 164.0
+     "close": 163.9
     }
    ]
   },
   "BORR.OL": {
-   "last": 42.98,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 43.07,
+   "asOf": "2026-12-02T13:45:00+01:00",
    "prevClose": 43.215,
-   "changePct": -0.54,
+   "changePct": -0.34,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1515,15 +1515,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 42.98
+     "close": 43.07
     }
    ]
   },
   "ODL.OL": {
-   "last": 106.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 106.2,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 105.0,
-   "changePct": 0.95,
+   "changePct": 1.14,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1556,13 +1556,13 @@
     },
     {
      "date": "2026-12-02",
-     "close": 106.0
+     "close": 106.2
     }
    ]
   },
   "AKSO.OL": {
    "last": 36.62,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 36.74,
    "changePct": -0.33,
    "intraday": true,
@@ -1603,7 +1603,7 @@
   },
   "NAS.OL": {
    "last": 12.94,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 13.09,
    "changePct": -1.15,
    "intraday": true,
@@ -1643,10 +1643,10 @@
    ]
   },
   "ATEA.OL": {
-   "last": 169.2,
-   "asOf": "2026-12-02T13:05:00+01:00",
+   "last": 169.0,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 167.0,
-   "changePct": 1.32,
+   "changePct": 1.2,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1679,15 +1679,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 169.2
+     "close": 169.0
     }
    ]
   },
   "KIT.OL": {
-   "last": 91.6,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 91.55,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 92.0,
-   "changePct": -0.43,
+   "changePct": -0.49,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1720,13 +1720,13 @@
     },
     {
      "date": "2026-12-02",
-     "close": 91.6
+     "close": 91.55
     }
    ]
   },
   "BONHR.OL": {
    "last": 293.0,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 291.0,
    "changePct": 0.69,
    "intraday": true,
@@ -1766,10 +1766,10 @@
    ]
   },
   "PLT.OL": {
-   "last": 13.6,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 13.64,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 14.14,
-   "changePct": -3.82,
+   "changePct": -3.54,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1802,15 +1802,15 @@
     },
     {
      "date": "2026-12-02",
-     "close": 13.6
+     "close": 13.64
     }
    ]
   },
   "AUTO.OL": {
-   "last": 16.64,
-   "asOf": "2026-12-02T13:20:00+01:00",
+   "last": 16.62,
+   "asOf": "2026-12-02T13:55:00+01:00",
    "prevClose": 16.51,
-   "changePct": 0.79,
+   "changePct": 0.67,
    "intraday": true,
    "dailyCloses": [
     {
@@ -1843,7 +1843,7 @@
     },
     {
      "date": "2026-12-02",
-     "close": 16.64
+     "close": 16.62
     }
    ]
   }
