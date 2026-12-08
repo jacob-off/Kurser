@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T23:45:41+00:00",
+ "generatedAt": "2026-12-08T03:45:42+00:00",
  "source": "Yahoo Finance via yfinance (kan være forsinket)",
  "quotes": {
   "OSEBX.OL": {
@@ -39,7 +39,7 @@
     },
     {
      "date": "2026-12-07",
-     "close": NaN
+     "close": 2142.77
     }
    ]
   },
@@ -80,7 +80,7 @@
     },
     {
      "date": "2026-12-07",
-     "close": NaN
+     "close": 2055.28
     }
    ]
   },
