@@ -1,18 +1,14 @@
 {
- "generatedAt": "2026-12-24T17:11:03+00:00",
+ "generatedAt": "2026-12-24T20:12:50+00:00",
  "source": "Yahoo Finance via yfinance (kan være forsinket)",
  "quotes": {
   "OSEBX.OL": {
-   "last": 2154.3601,
-   "asOf": "2026-12-23T16:15:00+01:00",
-   "prevClose": 2145.0601,
-   "changePct": 0.43,
+   "last": 2154.97,
+   "asOf": "2026-12-24T16:20:00+01:00",
+   "prevClose": 2154.98,
+   "changePct": -0.0,
    "intraday": true,
    "dailyCloses": [
-    {
-     "date": "2026-12-14",
-     "close": 2091.3
-    },
     {
      "date": "2026-12-15",
      "close": 2066.8
@@ -40,20 +36,20 @@
     {
      "date": "2026-12-23",
      "close": 2154.98
+    },
+    {
+     "date": "2026-12-24",
+     "close": 2154.97
     }
    ]
   },
   "OBX.OL": {
-   "last": 2064.9099,
-   "asOf": "2026-12-23T16:15:00+01:00",
-   "prevClose": 2054.8999,
-   "changePct": 0.49,
+   "last": 2065.97,
+   "asOf": "2026-12-24T16:20:00+01:00",
+   "prevClose": 2065.97,
+   "changePct": 0.0,
    "intraday": true,
    "dailyCloses": [
-    {
-     "date": "2026-12-14",
-     "close": 2003.2
-    },
     {
      "date": "2026-12-15",
      "close": 1978.37
@@ -80,6 +76,10 @@
     },
     {
      "date": "2026-12-23",
+     "close": 2065.97
+    },
+    {
+     "date": "2026-12-24",
      "close": 2065.97
     }
    ]
